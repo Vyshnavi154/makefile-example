@@ -1,3 +1,5 @@
+This is My script
+
 # makefile-example
 Good Makefile for C/C++
 
